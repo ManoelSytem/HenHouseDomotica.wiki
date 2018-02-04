@@ -15,3 +15,10 @@ Saiba mais: https://www.xamarin.com
 Detalhes e  diferenças: https://www.lambda3.com.br/2016/10/o-que-e-xamarin
 
 # Tela do Aplicativo
+https://github.com/ManoelSytem/HenHouseDomotica/blob/master/Xamarin/HenHouseDomotica/HenHouseDomotica/HenHouseDomotica/Resource/HenHouseDomoticaManoelSystem01.png
+
+https://github.com/ManoelSytem/HenHouseDomotica/blob/master/Xamarin/HenHouseDomotica/HenHouseDomotica/HenHouseDomotica/Resource/HenHouseDomoticaManoelSystem02.png
+
+https://github.com/ManoelSytem/HenHouseDomotica/blob/master/Xamarin/HenHouseDomotica/HenHouseDomotica/HenHouseDomotica/Resource/HenHouseDomoticaManoelSystem03.png
+
+https://github.com/ManoelSytem/HenHouseDomotica/blob/master/Xamarin/HenHouseDomotica/HenHouseDomotica/HenHouseDomotica/Resource/HenHouseDomoticaManoelSystem04.png
