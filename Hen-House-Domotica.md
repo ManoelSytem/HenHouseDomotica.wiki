@@ -13,3 +13,5 @@ e execute em múltiplas"
 Visual Estúdio Community
 Saiba mais: https://www.xamarin.com
 Detalhes e  diferenças: https://www.lambda3.com.br/2016/10/o-que-e-xamarin
+
+![](https://photos.google.com/share/AF1QipO7PwZx3FKKFnCPaJhFUpqyDXhTCgyxcajvCmTWR_GgWEAPPlpoVGnZv_CUeSvodg?key=SnNselUtR0JnN3A4WDQydXpRM281enVBRVZrZEVn)
